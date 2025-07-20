@@ -1,4 +1,4 @@
-### Hi, I'm Olivia (she/they) 👋
+### Hi, I'm Olivia (she/her) 👋
 
 <!--
 **olivia-clarkeedwards/olivia-clarkeedwards** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
