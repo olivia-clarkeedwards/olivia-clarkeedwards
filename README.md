@@ -19,5 +19,4 @@ Here are some ideas to get you started:
 🦎 Frontend React Developer at **Chameleon Creator**   
 🔭 **Dev Academy Aotearoa** bootcamp graduate   
 ⚛️ Have skills in **React**, **React-Redux** and **TypeScript**  
-🌱 **Curious** and **passionate** about learning new tech and working with others   
-📫 Reach me at **oliviaclarkeedwards@proton.me**  
+🌱 **Curious** and **passionate** about learning new tech and working with others
